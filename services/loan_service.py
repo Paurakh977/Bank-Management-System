@@ -5,8 +5,8 @@ This module handles loan operations such as application, approval, disbursement,
 
 from datetime import datetime, timedelta
 from models import Loan, PersonalLoan, HomeLoan, AutoLoan, Transaction
-from services import FileService, AccountService
-
+from services import  AccountService
+from services.file_service import FileService # due to circular import errors
 class LoanService:
     """Service for handling loan operations."""
     

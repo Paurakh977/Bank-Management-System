@@ -6,7 +6,7 @@ This module handles user authentication, registration, and password management.
 import hashlib
 import os
 from models import User
-from services import FileService
+from services.file_service import FileService
 
 class AuthService:
     """Service for handling user authentication and registration."""
