@@ -3,10 +3,8 @@
 This package contains modules for the user interface of the Bank Management System.
 """
 
-# Import UI classes for easy access
-from .cli import CLI
+from .cli import BankCLI
 
-# Define what should be imported with "from ui import *"
 __all__ = [
-    'CLI'
+    'BankCLI'
 ]

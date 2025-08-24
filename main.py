@@ -4,10 +4,9 @@ This is the main entry point for the Bank Management System application.
 It provides a command-line interface for users to interact with the system.
 """
 
-import os
 import sys
 from ui import BankCLI
-from services import FileService
+from services.file_service import FileService
 
 def main():
     """Main function to start the Bank Management System."""
